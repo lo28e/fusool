@@ -1,0 +1,14 @@
+# فصول · Fusool
+
+لعبة مغامرات بيكسل آرت، عربي وإنجليزي، حتى أربعة لاعبين.
+
+**التحميل للأندرويد (8 أو أحدث):** حمّل [Fusool.apk](Fusool.apk?raw=1) وثبّته. بعدها التحديثات تنزل لحالها إذا فتحت اللعبة ومعك نت.
+
+باقي الملفات هنا يستخدمها التطبيق للتحديث.
+
+## Credits
+
+Pixel art by Aleksandr Makarov (IKnowKingRabbit), https://iknowkingrabbit.itch.io/
+Ignis dragon by DracoForge Studio. Vampire Gargoyle by dangp2660.
+
+The artwork is included only as part of this game and stays the property of its artists. Please do not extract or redistribute it. Get it from the artists' own pages.
